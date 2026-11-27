@@ -1,1 +1,5 @@
-Royal Wedding V7 — invitation only. Open index.html in Chrome. Keep style.css, script.js and assets together. Replace photo placeholders with your photos in assets (see script.js for filenames). Original synthesized instrumental demo included; replace assets/music.mp3 with licensed music if desired. Exact map location remains pending. For free hosting upload index.html, style.css, script.js and assets to a public GitHub repository, then Settings > Pages > Deploy from a branch > main / root. Published details and photos are public. No RSVP or database required.
+Royal Wedding V25 — Our Love, Illustrated
+Extract all files and open index.html. Upload all files and assets to your existing hosting repository to publish.
+Four personalized watercolor story illustrations are assets/story1.webp through story4.webp.
+Replace assets/gallery1.jpg through gallery10.jpg with your preferred photos using the same names. Replace couple.jpg, groom.jpg and bride.jpg to update the welcome portraits. The individual portraits are crops of a supplied couple photo.
+Existing music, wedding details, calendar, directions, invitation opening and gallery controls are retained.
