@@ -310,3 +310,10 @@ footer .closing-actions #share svg{width:20px;height:20px;flex:none}
 #story-section #story .story-card p{line-height:1.65;}
 #story-section #story .story-marker{box-shadow:0 0 0 4px #fffaf5,inset 0 0 0 3px #fffaf5;}
 @media(max-width:700px){#story-section #story{gap:26px;}#story-section #story .story-illustration{padding:4px;outline-offset:2px;}#story-section #story .story-card{gap:16px;}#story-section #story .story-card h3{font-size:clamp(1.8rem,7vw,2.4rem);}}
+
+/* V50 — gallery button contrast; preserve circular navigation */
+#gallery .gallery-controls button{background:#65404b!important;color:#fffaf5!important;-webkit-text-fill-color:#fffaf5!important;opacity:1;border:1px solid #c8aa83!important;min-height:44px;touch-action:manipulation;}
+#gallery .gallery-controls #resetPhoto{background:#fffaf5!important;color:#65404b!important;-webkit-text-fill-color:#65404b!important;}
+#gallery .gallery-controls button:focus-visible{outline:2px solid #65404b;outline-offset:3px;}
+#gallery .gallery-controls button:active{filter:brightness(.94);transform:none;}
+@media(hover:none){#gallery .gallery-controls button:hover{filter:none;transform:none;}}
