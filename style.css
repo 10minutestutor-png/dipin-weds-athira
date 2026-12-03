@@ -178,3 +178,14 @@ section h2{letter-spacing:-.025em}#gallery .gallery{margin-bottom:34px}
 #gallery .gallery-controls button{border:1px solid #c8aa83;background:#fffaf5;color:#65404b;border-radius:3px}#gallery .gallery-controls button:hover{background:#65404b;color:#fffaf5}
 @media(max-width:600px){#gallery .gallery{padding:8px;gap:10px;max-width:440px}#gallery .album-frame{padding:5px 5px 8px}#gallery .album-frame figcaption{font-size:11px;padding-top:7px}#gallery .album-frame figcaption small{font-size:8px}}
 @media(prefers-reduced-motion:reduce){#gallery .album-frame{transition:none}}
+
+/* Photo refresh: match native landscape and portrait proportions. */
+#welcome .couple-photo[data-photo]{aspect-ratio:4/3;}
+#welcome .portrait[data-photo]{aspect-ratio:3/4;}
+
+#welcome .couple-photo[data-photo]{box-sizing:border-box;width:100%;max-width:560px;aspect-ratio:4/3;background-size:contain!important;overflow:hidden;}
+#welcome .portrait[data-photo]{box-sizing:border-box;}
+@media(max-width:600px){#welcome .couple-photo[data-photo]{width:94%;max-width:none;}}
+
+/* Clearly distinguish the capital A in the bride name. */
+h1 .bride-signature .capital-a{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-weight:500;font-size:1.04em;display:inline;letter-spacing:-.035em;}
