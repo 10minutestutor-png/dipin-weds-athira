@@ -277,3 +277,36 @@ footer .closing-date{letter-spacing:.15em;color:#76515b;margin-top:18px}
 @media(prefers-reduced-motion:reduce){footer .closing-actions a:hover,footer .closing-actions button:hover{transform:none}}
 
 footer .closing-actions #share svg{width:20px;height:20px;flex:none}
+
+/* V45 — manual stacked album */
+#gallery .gallery{display:grid!important;grid-template-columns:minmax(0,1fr)!important;max-width:560px!important;width:calc(100% - 48px)!important;gap:0!important;padding:0!important;margin:42px auto 36px!important;isolation:isolate;overflow:visible!important;touch-action:pan-y}
+#gallery .gallery .album-frame{grid-area:1/1;position:relative;width:100%;box-sizing:border-box;border:1px solid #c8aa83!important;background:#fffaf5;transform-origin:center;transition:transform .45s ease,opacity .3s ease;box-shadow:0 12px 30px #65404b26;margin:0!important}
+#gallery .gallery .album-frame[data-depth="0"]{transform:none!important}
+#gallery .gallery .album-frame[data-depth="1"]{transform:translate(9px,9px) rotate(4deg)!important;pointer-events:none}
+#gallery .gallery .album-frame[data-depth="2"]{transform:translate(-9px,12px) rotate(-4deg)!important;pointer-events:none}
+#gallery .gallery .album-frame[data-depth="3"]{transform:translate(0,17px) rotate(2deg)!important;pointer-events:none}
+#gallery .gallery [data-photo]{background-size:contain!important;background-repeat:no-repeat!important;aspect-ratio:4/3!important;cursor:zoom-in}
+#gallery #photoStatus{color:#76515b;margin-top:12px;font-size:.95rem}
+#gallery #largePhoto{background-size:contain!important;background-repeat:no-repeat!important;background-position:center!important}
+@media(max-width:650px){#gallery .gallery{max-width:400px!important;margin:30px auto!important;width:calc(100% - 38px)!important}}
+@media(prefers-reduced-motion:reduce){#gallery .gallery .album-frame{transition:none!important}}
+
+/* V47 - compact stacked album, desktop only */
+@media(min-width:651px){
+ #gallery .gallery{max-width:490px!important;margin:25px auto 30px!important;}
+}
+@media(max-width:650px){
+ #gallery .gallery{margin:22px auto 30px!important;}
+}
+
+/* V48 — uniform storybook artwork, scoped to story only */
+#story-section #story .story-illustration{box-sizing:border-box;width:100%;min-width:0;padding:6px;overflow:hidden;border:1px solid #b99a70;outline:1px solid #c8aa8350;outline-offset:3px;border-radius:10px!important;box-shadow:0 10px 28px #65404b14;}
+#story-section #story .story-card .story-illustration img{display:block;width:100%;height:auto!important;aspect-ratio:3/2!important;object-fit:cover!important;object-position:center 38%!important;border-radius:5px;}
+#story-section #story .story-card:first-child .story-illustration img{object-position:center center!important;}
+#story-section #story .story-card:nth-child(4) .story-illustration img{object-position:center 25%!important;}
+#story-section #story{gap:36px;}
+#story-section #story:before{width:1px;background:linear-gradient(transparent,#b99a70 8%,#c8aa83 92%,transparent);}
+#story-section #story .story-card h3{text-wrap:balance;}
+#story-section #story .story-card p{line-height:1.65;}
+#story-section #story .story-marker{box-shadow:0 0 0 4px #fffaf5,inset 0 0 0 3px #fffaf5;}
+@media(max-width:700px){#story-section #story{gap:26px;}#story-section #story .story-illustration{padding:4px;outline-offset:2px;}#story-section #story .story-card{gap:16px;}#story-section #story .story-card h3{font-size:clamp(1.8rem,7vw,2.4rem);}}
