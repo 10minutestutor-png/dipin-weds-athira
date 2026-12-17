@@ -467,3 +467,30 @@ body.cinema-start .signature>span,body.cinema-start .signature>i{animation:name6
 #gallery .gallery .album-frame{transition:transform .65s cubic-bezier(.2,.7,.2,1),opacity .35s ease!important}
 }
 @media(max-width:350px){#events .luxe-event-actions{grid-template-columns:1fr}#events .luxe-event-card{padding-inline:14px}}
+
+
+/* V68.1 readability + premium font refinements */
+:root{--luxe-serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;--luxe-script:'Allura','Great Vibes','Brush Script MT',cursive}
+body{font-family:var(--luxe-serif)}
+.signature{font-family:var(--luxe-script)!important;font-size:clamp(3.55rem,12vw,7.2rem);letter-spacing:.01em}
+.signature .bride-signature,.signature .capital-a{font-family:var(--luxe-script)!important;text-transform:none!important;font-variant:normal!important}
+.signature .capital-a{font-size:1.02em}
+#envelope .envelope-center h2{font-family:var(--luxe-script)!important;letter-spacing:.01em}
+#events .luxe-switch button{color:#6b5a3a!important;font-weight:600;text-shadow:none}
+#events .luxe-switch button[aria-selected=true]{color:#fffaf0!important}
+#events .luxe-event-symbol{width:42px!important;height:42px!important;margin:0 auto 9px!important}
+#events .luxe-intro,#events .luxe-event-note{color:#395246!important}
+#events .luxe-event-head h3{color:#123d34!important}
+#events .luxe-event-date{color:#9a793d!important;font-weight:700;letter-spacing:.14em}
+#events .luxe-detail{color:#173d33!important;border-top-color:#d8ceb6!important}
+#events .luxe-detail strong{color:#123d34!important}
+#events .luxe-detail div>span:not(:empty){color:#5b625c!important}
+#events .luxe-event-actions button{background:#fffdf5!important;color:#153f34!important;border-color:#174435!important;font-weight:600}
+#events .luxe-event-actions a{background:#153f34!important;color:#fff9ed!important}
+#events .luxe-event-actions a span,#events .luxe-event-actions button span{color:inherit!important}
+#events .luxe-map-note{color:#667064!important}
+@media(max-width:700px){.signature{font-size:clamp(3.2rem,13vw,5.2rem)}#events .luxe-event-symbol{width:38px!important;height:38px!important}}
+
+/* V68.2 — matched calligraphy for both names */
+#home h1.signature,#home h1.signature>span,#home h1.signature .capital-a{font-family:var(--luxe-script)!important;font-style:normal!important;font-weight:400!important;letter-spacing:0!important;text-transform:none!important;font-variant:normal!important}
+#home h1.signature .capital-a{font-size:1em}
