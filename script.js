@@ -41,8 +41,8 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObse
 // Optional hands-free scrolling; manual interaction pauses it.
 (()=>{const b=document.getElementById('autoScroll'), envelope=document.getElementById('envelope');let active=false,frame=0,last=0,target=0,speed=0;
 function stop(){active=false;cancelAnimationFrame(frame);b.textContent='↓ Auto scroll';b.setAttribute('aria-pressed','false');}
-function step(t){if(!active)return;if(document.hidden||document.querySelector('dialog[open]')){stop();return;}if(!last)last=t;const dt=Math.min(t-last,50);speed=Math.min(.085,speed+dt*.00009);target+=dt*speed;last=t;window.scrollTo({top:target,behavior:'instant'});if(target>=document.documentElement.scrollHeight-innerHeight-1){stop();return;}frame=requestAnimationFrame(step);}
-b.onclick=()=>{if(b.hidden)return;if(active){stop();return;}active=true;last=0;speed=.055;target=scrollY;b.textContent='Ⅱ Pause scroll';b.setAttribute('aria-pressed','true');frame=requestAnimationFrame(step);};
+function step(t){if(!active)return;if(document.hidden||document.querySelector('dialog[open]')){stop();return;}if(!last)last=t;const dt=Math.min(t-last,50);speed=Math.min(.070,speed+dt*.000075);target+=dt*speed;last=t;window.scrollTo({top:target,behavior:'instant'});if(target>=document.documentElement.scrollHeight-innerHeight-1){stop();return;}frame=requestAnimationFrame(step);}
+b.onclick=()=>{if(b.hidden)return;if(active){stop();return;}active=true;last=0;speed=.045;target=scrollY;b.textContent='Ⅱ Pause scroll';b.setAttribute('aria-pressed','true');frame=requestAnimationFrame(step);};
 for(const event of ['wheel','touchstart','pointerdown'])window.addEventListener(event,e=>{if(active&&!b.contains(e.target))stop();},{passive:true});window.addEventListener('keydown',e=>{if(active&&['ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' '].includes(e.key)&&e.target!==b)stop();});document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});})();
 
 const sc=$('scratch'), sx=sc.getContext('2d',{willReadFrequently:true});let scratching=false,last=null;

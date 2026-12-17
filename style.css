@@ -494,3 +494,27 @@ body{font-family:var(--luxe-serif)}
 /* V68.2 — matched calligraphy for both names */
 #home h1.signature,#home h1.signature>span,#home h1.signature .capital-a{font-family:var(--luxe-script)!important;font-style:normal!important;font-weight:400!important;letter-spacing:0!important;text-transform:none!important;font-variant:normal!important}
 #home h1.signature .capital-a{font-size:1em}
+
+/* V68.3 — responsive fit, without changing the invitation design */
+#home h1.signature{max-width:100%;font-size:clamp(2.65rem,6vw,5.1rem)!important;line-height:1.12!important}
+#home h1.signature>span{white-space:nowrap}
+@media(min-width:701px){#home h1.signature{display:flex;align-items:baseline;justify-content:center;gap:.18em;flex-wrap:wrap}#home h1.signature>span,#home h1.signature>i{display:inline-block;margin:0}#home h1.signature:after{flex-basis:100%;margin:5px auto}}
+@media(max-width:700px){#home h1.signature{font-size:clamp(2.4rem,11vw,4.3rem)!important}#home h1.signature>span{display:block}#home h1.signature>i{display:block;margin:0 auto}}
+#surprise .heart-wrap{width:min(66vw,270px,max(156px,36svh))!important;max-width:100%}
+#envelope{overflow-y:auto;overflow-x:hidden}
+#envelope .envelope-center{min-width:0;max-width:100%}
+#envelope .envelope-center h2{font-size:clamp(2.1rem,9vw,5rem);overflow-wrap:normal;text-wrap:balance}
+main section,main header,#events,#gallery{scroll-margin-top:var(--invitation-nav-offset,85px)}
+#music{right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom))}
+#autoScroll{right:max(16px,env(safe-area-inset-right));bottom:calc(max(16px,env(safe-area-inset-bottom)) + 60px)}
+@media(max-width:380px){main nav{gap:4px;padding-inline:5px}main nav a,main nav a:first-child{padding-inline:4px;white-space:nowrap;letter-spacing:.035em}#events .luxe-event-actions{grid-template-columns:1fr}#events .luxe-event-card{padding-inline:14px}}
+@media(max-height:500px) and (orientation:landscape){#envelope .envelope-center{padding:12px}#envelope .envelope-center #open{width:76px;height:76px;margin:8px auto 12px}#envelope .envelope-center #open span{font-size:38px}#envelope .envelope-center h2{font-size:clamp(2rem,7vh,3rem);margin:8px 0 5px}#envelope .open-label{margin:6px auto}#home{padding-block:18px 30px}#home h1.signature{font-size:clamp(2.3rem,6vw,3.4rem)!important}#music{width:48px;height:48px;min-width:48px}#autoScroll{bottom:70px}}
+
+/* V68.4 — final reading comfort refinements */
+#surprise .heart-wrap{width:min(57.75vw,236.25px,max(136.5px,31.5svh))!important}
+#home #scratchStatus,#home .tagline,#home .blessing,#home .forever-line,#home .count-intro,#home #surprise .eyebrow{color:#245044!important}
+#welcome .profile-relation,#welcome .profile-address,#welcome .family-detail,#gallery .album-subtitle,#gallery #photoStatus,#story-section .story-intro{color:#304f42!important}
+#events .luxe-intro,#events .luxe-event-note{color:#304f42!important}
+#events .luxe-event-date{color:#80602e!important}
+#events .luxe-detail div>span:not(:empty),#events .luxe-map-note{color:#485449!important}
+#envelope .envelope-center #open span{color:#79572f!important}
