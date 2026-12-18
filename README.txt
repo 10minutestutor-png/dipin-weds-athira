@@ -1,5 +1,7 @@
-Royal Wedding V25 — Our Love, Illustrated
-Extract all files and open index.html. Upload all files and assets to your existing hosting repository to publish.
-Four personalized watercolor story illustrations are assets/story1.webp through story4.webp.
-Replace assets/gallery1.jpg through gallery10.jpg with your preferred photos using the same names. Replace couple.jpg, groom.jpg and bride.jpg to update the welcome portraits. The individual portraits are crops of a supplied couple photo.
-Existing music, wedding details, calendar, directions, invitation opening and gallery controls are retained.
+Dipin & Athira — V69 Final Edition
+
+Extract all files and upload index.html, style.css, script.js and the assets folder to the existing hosting repository. The retained royal.css is a legacy stylesheet and is not linked.
+
+Final refinements: sticky navigation controls (no floating overlap), automatic scroll starts after fireworks and pauses on interaction, reception first by default, accessible event tabs, gallery swipe handling, responsive fit, readability and reduced-motion support. All original event details, photos and music are preserved.
+
+Before publishing, confirm event timings and directions are correct; the wedding directions are an address search, not a verified pin.
