@@ -38,6 +38,7 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObse
  document.querySelectorAll('#story .story-card').forEach(card => storyObserver.observe(card));
 }
 
+<<<<<<< HEAD
 // V69: gentle automatic scrolling after the heart celebration; manual input pauses the tour.
 const tour=(()=>{const b=$('autoScroll');let active=false,frame=0,last=0,target=0,speed=0,pending=0,holdUntil=0;let visited=new Set();
 function state(){const label=active?'Pause automatic scrolling':'Start automatic scrolling';b.textContent=active?'Ⅱ':'↓';b.title=label;b.setAttribute('aria-label',label);b.setAttribute('aria-pressed',String(active));}
@@ -50,6 +51,14 @@ function start(){clearTimeout(pending);pending=0;if(document.hidden||document.qu
 function schedule(){if(motion.matches||document.hidden)return;pending=setTimeout(start,2200);}
 b.onclick=()=>{if(active||pending){stop();return;}start();};
 for(const type of ['wheel','touchstart','pointerdown'])window.addEventListener(type,e=>{if((active||pending)&&!b.contains(e.target))stop();},{passive:true});window.addEventListener('keydown',e=>{if((active||pending)&&['ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' ','Escape','Tab'].includes(e.key)&&e.target!==b)stop();});document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});motion.addEventListener?.('change',()=>{if(motion.matches)stop();});return {schedule,stop};})();
+=======
+// Optional hands-free scrolling; manual interaction pauses it.
+(()=>{const b=document.getElementById('autoScroll'), envelope=document.getElementById('envelope');let active=false,frame=0,last=0,target=0,speed=0;
+function stop(){active=false;cancelAnimationFrame(frame);b.textContent='↓ Auto scroll';b.setAttribute('aria-pressed','false');}
+function step(t){if(!active)return;if(document.hidden||document.querySelector('dialog[open]')){stop();return;}if(!last)last=t;const dt=Math.min(t-last,50);speed=Math.min(.070,speed+dt*.000075);target+=dt*speed;last=t;window.scrollTo({top:target,behavior:'instant'});if(target>=document.documentElement.scrollHeight-innerHeight-1){stop();return;}frame=requestAnimationFrame(step);}
+b.onclick=()=>{if(b.hidden)return;if(active){stop();return;}active=true;last=0;speed=.045;target=scrollY;b.textContent='Ⅱ Pause scroll';b.setAttribute('aria-pressed','true');frame=requestAnimationFrame(step);};
+for(const event of ['wheel','touchstart','pointerdown'])window.addEventListener(event,e=>{if(active&&!b.contains(e.target))stop();},{passive:true});window.addEventListener('keydown',e=>{if(active&&['ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' '].includes(e.key)&&e.target!==b)stop();});document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});})();
+>>>>>>> 7a45a0b7821f3703f334142bf1983e72478b8747
 
 const sc=$('scratch'), sx=sc.getContext('2d',{willReadFrequently:true});let scratching=false,last=null;
 const heart=new Path2D('M150 273 C115 245 12 177 12 91 C12 12 106 -4 150 72 C194 -4 288 12 288 91 C288 177 185 245 150 273Z');

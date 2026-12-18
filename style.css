@@ -518,6 +518,7 @@ main section,main header,#events,#gallery{scroll-margin-top:var(--invitation-nav
 #events .luxe-event-date{color:#80602e!important}
 #events .luxe-detail div>span:not(:empty),#events .luxe-map-note{color:#485449!important}
 #envelope .envelope-center #open span{color:#79572f!important}
+<<<<<<< HEAD
 
 /* V69 final polish — keep existing imagery and layout. */
 :root{color-scheme:light;--reading-ink:#234739;--reading-muted:#395649;--reading-gold:#765729}
@@ -552,3 +553,5 @@ main footer{padding-bottom:max(40px,env(safe-area-inset-bottom))!important;}
 @media(max-width:315px){main nav{flex-wrap:wrap;gap:2px 9px}main nav a,main nav a:first-child{min-height:34px}main nav .nav-tools{justify-content:center}}
 @media(prefers-reduced-motion:no-preference){#gallery .gallery .album-frame[data-depth="0"] [data-photo].featured{animation:galleryFocus69 .48s ease-out both}@keyframes galleryFocus69{from{opacity:.72}to{opacity:1}}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.film-item,.luxe-scene,.reveal{opacity:1!important;transform:none!important;translate:none!important;transition:none!important;}#gallery .gallery .album-frame,#gallery .gallery [data-photo]{animation:none!important;transition:none!important;}}
+=======
+>>>>>>> 7a45a0b7821f3703f334142bf1983e72478b8747
